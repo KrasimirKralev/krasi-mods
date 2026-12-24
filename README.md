@@ -18,7 +18,8 @@ you configure it.
 model-guard is the first. Unofficial; not affiliated with Anthropic.
 
 > Want **one** model for every subagent? You don't need this plugin: set `CLAUDE_CODE_SUBAGENT_MODEL`
-> and `CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`. model-guard is for rules.
+> and `CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1` (forks, and skills that run in a subagent with
+> `model: inherit`, still run on their parent's model). model-guard is for rules.
 
 ## What it does for you
 
@@ -31,13 +32,15 @@ model-guard is the first. Unofficial; not affiliated with Anthropic.
 
 ## Install
 
-One command from your shell, with a first setting:
+One command from your shell, with a first setting (this `--marketplace` flag needs Claude Code
+2.1.292 or later):
 
 ```sh
 claude plugin install model-guard --marketplace KrasimirKralev/krasi-mods --config default=sonnet
 ```
 
-Or inside a Claude Code session: `/plugin install model-guard --marketplace KrasimirKralev/krasi-mods`,
+Or inside a Claude Code session, on any version model-guard supports:
+`/plugin install model-guard --marketplace KrasimirKralev/krasi-mods`,
 then set the `model-guard` rows in `/config`. The install may say options are not set yet; that is
 fine, since empty means off.
 
