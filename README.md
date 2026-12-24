@@ -125,6 +125,12 @@ claude plugin marketplace remove krasi-mods
 Issues and pull requests are welcome; [CONTRIBUTING.md](CONTRIBUTING.md) says how to run the tests.
 Changes are in the [changelog](CHANGELOG.md).
 
+## How it was built
+
+model-guard began in October 2026 as a private mod with one hard-coded routing policy, written with Claude Code
+against its function-hooks API. This public version replaces that policy with three `/config` settings, ships with no
+policy at all, and adds tests for setting parsing, broken input and rule order, run by `claude plugin test`.
+
 ## License
 
 [MIT](LICENSE). Built on Claude Code's plugin and mods APIs.
